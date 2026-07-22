@@ -1,0 +1,17 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="36" fill="#EFDDF7"/>
+  <rect x="48" y="48" width="864" height="624" rx="30" fill="#FCF6FF"/>
+  <circle cx="326" cy="194" r="62" fill="#C79BD3"/>
+  <circle cx="634" cy="194" r="62" fill="#C79BD3"/>
+  <circle cx="480" cy="286" r="174" fill="#D8B4E2"/>
+  <circle cx="406" cy="268" r="22" fill="#6D597A"/>
+  <circle cx="554" cy="268" r="22" fill="#6D597A"/>
+  <ellipse cx="480" cy="324" rx="52" ry="40" fill="#FFF1F8"/>
+  <ellipse cx="480" cy="322" rx="18" ry="14" fill="#6D597A"/>
+  <path d="M446 370C462 390 498 390 514 370" stroke="#6D597A" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="330" cy="500" r="48" fill="#D8B4E2"/>
+  <circle cx="630" cy="500" r="48" fill="#D8B4E2"/>
+  <rect x="382" y="430" width="196" height="146" rx="68" fill="#D8B4E2"/>
+  <path d="M438 420L480 458L522 420" stroke="#E56B6F" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="480" y="640" text-anchor="middle" font-family="Verdana, sans-serif" font-size="48" font-weight="700" fill="#6D597A">PLUSH TOY</text>
+</svg>

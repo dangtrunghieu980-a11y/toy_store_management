@@ -1,0 +1,32 @@
+[
+  {
+    "id": 3,
+    "employee_name": "Phạm Thị Duyên",
+    "toy_name": "Khủng Long Nhảy Múa",
+    "imageUrl": "",
+    "quantity": 120,
+    "import_price": "15.00",
+    "supplier_name": "Kho Nhập Tổng",
+    "created_at": "2026-04-01T01:58:24.000Z"
+  },
+  {
+    "id": 1,
+    "employee_name": "Phạm Thị Duyên",
+    "toy_name": "Robot Action Figure X1",
+    "imageUrl": "https://tse1.mm.bing.net/th/id/OIP.MebR6Z4H-zrowtkpzIty1QHaIt?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "quantity": 50,
+    "import_price": "15.00",
+    "supplier_name": "Kho Đồ Chơi Tổng",
+    "created_at": "2026-04-01T01:33:34.000Z"
+  },
+  {
+    "id": 2,
+    "employee_name": "Phạm Thị Duyên",
+    "toy_name": "Lego Castle Set Pro",
+    "imageUrl": "https://tse2.mm.bing.net/th/id/OIP.HsADRl-WyD7xNZ8PzFha9AAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+    "quantity": 15,
+    "import_price": "45.00",
+    "supplier_name": "Lego VN",
+    "created_at": "2026-04-01T01:33:34.000Z"
+  }
+]

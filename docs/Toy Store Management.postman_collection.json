@@ -1,0 +1,291 @@
+{
+  "info": {
+    "_postman_id": "29db26ab-a39e-432b-95bc-04f3f0950a39",
+    "name": "Toy Store Management API",
+    "description": "Postman collection for the local Toy Store Management Next.js API. Run CRUD requests in order inside each folder because create requests save IDs for later requests.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3001" },
+    { "key": "customerId", "value": "1" },
+    { "key": "employeeId", "value": "1" },
+    { "key": "toyId", "value": "1" },
+    { "key": "orderId", "value": "1" },
+    { "key": "accountRequestId", "value": "1" }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login admin",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"admin\"\n}" },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Login customer",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"username\": \"khachhang1\",\n  \"password\": \"pass123\"\n}" },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Change password example",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"id\": 1,\n  \"role\": \"customer\",\n  \"currentPassword\": \"pass123\",\n  \"newPassword\": \"pass123\"\n}" },
+            "url": "{{baseUrl}}/api/auth/password"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Customers CRUD",
+      "item": [
+        {
+          "name": "List customers",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/customers" }
+        },
+        {
+          "name": "Create customer",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": ["const body = pm.response.json();", "if (body.id) pm.collectionVariables.set('customerId', body.id);"] }
+          }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Khach Hang Postman\",\n  \"phone\": \"0909000001\",\n  \"email\": \"postman.customer@example.com\",\n  \"address\": \"Quan 1, TP.HCM\"\n}" },
+            "url": "{{baseUrl}}/api/customers"
+          }
+        },
+        {
+          "name": "Get created customer",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/customers/{{customerId}}" }
+        },
+        {
+          "name": "Update created customer",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Khach Hang Postman Updated\",\n  \"phone\": \"0909000002\",\n  \"email\": \"postman.customer.updated@example.com\",\n  \"address\": \"Quan 3, TP.HCM\"\n}" },
+            "url": "{{baseUrl}}/api/customers/{{customerId}}"
+          }
+        },
+        {
+          "name": "Delete created customer",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/customers/{{customerId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Employees CRUD",
+      "item": [
+        {
+          "name": "List employees",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/employees" }
+        },
+        {
+          "name": "Create employee",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": ["const body = pm.response.json();", "if (body.id) pm.collectionVariables.set('employeeId', body.id);"] }
+          }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Nhan Vien Postman\",\n  \"role\": \"Nhan vien ban hang\",\n  \"phone\": \"0908000001\",\n  \"salary\": 8000000\n}" },
+            "url": "{{baseUrl}}/api/employees"
+          }
+        },
+        {
+          "name": "Get created employee",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/employees/{{employeeId}}" }
+        },
+        {
+          "name": "Update created employee",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Nhan Vien Postman Updated\",\n  \"role\": \"Quan ly kho\",\n  \"phone\": \"0908000002\",\n  \"salary\": 9000000\n}" },
+            "url": "{{baseUrl}}/api/employees/{{employeeId}}"
+          }
+        },
+        {
+          "name": "Delete created employee",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/employees/{{employeeId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Toys CRUD",
+      "item": [
+        {
+          "name": "List toys",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/toys" }
+        },
+        {
+          "name": "Create toy",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": ["const body = pm.response.json();", "if (body.id) pm.collectionVariables.set('toyId', body.id);"] }
+          }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Do choi Postman\",\n  \"category\": \"Lego\",\n  \"main_category\": \"Do choi lap rap\",\n  \"age_group\": \"3-6 tuoi\",\n  \"description\": \"San pham dung de test API\",\n  \"price\": 25.5,\n  \"stock\": 10,\n  \"imageUrl\": \"/toys/products/postman-test.png\"\n}" },
+            "url": "{{baseUrl}}/api/toys"
+          }
+        },
+        {
+          "name": "Get created toy",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/toys/{{toyId}}" }
+        },
+        {
+          "name": "Update created toy",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"name\": \"Do choi Postman Updated\",\n  \"category\": \"Lego\",\n  \"main_category\": \"Do choi lap rap\",\n  \"age_group\": \"6-12 tuoi\",\n  \"description\": \"San pham da cap nhat\",\n  \"price\": 30,\n  \"stock\": 12,\n  \"imageUrl\": \"/toys/products/postman-test.png\"\n}" },
+            "url": "{{baseUrl}}/api/toys/{{toyId}}"
+          }
+        },
+        {
+          "name": "Delete created toy",
+          "request": { "method": "DELETE", "url": "{{baseUrl}}/api/toys/{{toyId}}" }
+        }
+      ]
+    },
+    {
+      "name": "Orders",
+      "item": [
+        {
+          "name": "List orders",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/orders" }
+        },
+        {
+          "name": "List orders by customer",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/orders?customer_id=1" }
+        },
+        {
+          "name": "Create order",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": ["const body = pm.response.json();", "if (body.id) pm.collectionVariables.set('orderId', body.id);"] }
+          }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"customer_id\": 1,\n  \"items\": [\n    { \"toy_id\": 1, \"quantity\": 2 }\n  ],\n  \"total_price\": 59.98,\n  \"recipient_name\": \"Nguyen Van A\",\n  \"recipient_phone\": \"0901234567\",\n  \"shipping_address\": \"Quan 1, TP.HCM\",\n  \"note\": \"Don hang test tu Postman\",\n  \"payment_method\": \"cod\"\n}" },
+            "url": "{{baseUrl}}/api/orders"
+          }
+        },
+        {
+          "name": "Complete created order",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"status\": \"Completed\"\n}" },
+            "url": "{{baseUrl}}/api/orders/{{orderId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Warehouse",
+      "item": [
+        {
+          "name": "List warehouse receipts",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/warehouse" }
+        },
+        {
+          "name": "Import existing toy",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"employee_id\": 1,\n  \"is_new_toy\": false,\n  \"toy_id\": 1,\n  \"quantity\": 5,\n  \"import_price\": 10,\n  \"supplier_name\": \"Postman Supplier\"\n}" },
+            "url": "{{baseUrl}}/api/warehouse"
+          }
+        },
+        {
+          "name": "Import new toy",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"employee_id\": 1,\n  \"is_new_toy\": true,\n  \"quantity\": 8,\n  \"import_price\": 12,\n  \"supplier_name\": \"Postman Supplier\",\n  \"toy_name\": \"Do choi nhap kho Postman\",\n  \"toy_category\": \"Lego\",\n  \"retail_price\": 20,\n  \"imageUrl\": \"/toys/products/postman-warehouse.png\"\n}" },
+            "url": "{{baseUrl}}/api/warehouse"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Accounts",
+      "item": [
+        {
+          "name": "List accounts",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/accounts" }
+        },
+        {
+          "name": "Get customer account",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/accounts/1?type=customer" }
+        },
+        {
+          "name": "Create customer account",
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"type\": \"customer\",\n  \"name\": \"Tai Khoan Postman\",\n  \"username\": \"postman_account\",\n  \"password\": \"pass123\",\n  \"phone\": \"0907000001\",\n  \"email\": \"postman.account@example.com\",\n  \"address\": \"Quan 1, TP.HCM\"\n}" },
+            "url": "{{baseUrl}}/api/accounts"
+          }
+        },
+        {
+          "name": "Update customer account 1 example",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"id\": 1,\n  \"type\": \"customer\",\n  \"username\": \"khachhang1\",\n  \"password\": \"pass123\"\n}" },
+            "url": "{{baseUrl}}/api/accounts"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Account requests",
+      "item": [
+        {
+          "name": "List pending account requests",
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/account-requests" }
+        },
+        {
+          "name": "Create customer account request",
+          "event": [{
+            "listen": "test",
+            "script": { "exec": ["const body = pm.response.json();", "if (body.id) pm.collectionVariables.set('accountRequestId', body.id);"] }
+          }],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"type\": \"customer\",\n  \"name\": \"Dang Ky Postman\",\n  \"username\": \"postman_registration\",\n  \"password\": \"pass123\",\n  \"phone\": \"0906000001\",\n  \"email\": \"postman.registration@example.com\",\n  \"address\": \"Quan 1, TP.HCM\"\n}" },
+            "url": "{{baseUrl}}/api/account-requests"
+          }
+        },
+        {
+          "name": "Approve created account request",
+          "request": {
+            "method": "PUT",
+            "header": [{ "key": "Content-Type", "value": "application/json" }],
+            "body": { "mode": "raw", "raw": "{\n  \"id\": {{accountRequestId}},\n  \"action\": \"approve\"\n}" },
+            "url": "{{baseUrl}}/api/account-requests"
+          }
+        }
+      ]
+    }
+  ]
+}

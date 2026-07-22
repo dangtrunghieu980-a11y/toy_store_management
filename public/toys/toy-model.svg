@@ -1,0 +1,18 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="36" fill="#DDEBFF"/>
+  <rect x="48" y="48" width="864" height="624" rx="30" fill="#F8FBFF"/>
+  <rect x="130" y="470" width="700" height="110" rx="30" fill="#324A6D"/>
+  <rect x="148" y="488" width="664" height="74" rx="24" fill="#4D6994"/>
+  <path d="M245 418C245 311.41 331.41 225 438 225H526C632.59 225 719 311.41 719 418V430H245V418Z" fill="#E8505B"/>
+  <path d="M292 417C292 337.471 356.471 273 436 273H523C602.529 273 667 337.471 667 417V430H292V417Z" fill="#FFFFFF"/>
+  <path d="M360 219L470 136L576 219H360Z" fill="#FFC857"/>
+  <rect x="452" y="132" width="28" height="184" rx="14" fill="#324A6D"/>
+  <rect x="478" y="214" width="204" height="34" rx="17" transform="rotate(22 478 214)" fill="#FFC857"/>
+  <circle cx="334" cy="470" r="62" fill="#1C2A3A"/>
+  <circle cx="334" cy="470" r="34" fill="#DDEBFF"/>
+  <circle cx="630" cy="470" r="62" fill="#1C2A3A"/>
+  <circle cx="630" cy="470" r="34" fill="#DDEBFF"/>
+  <circle cx="242" cy="194" r="64" fill="#7FB3FF"/>
+  <path d="M206 202L242 162L278 202L242 242L206 202Z" fill="#FFFFFF"/>
+  <text x="482" y="605" text-anchor="middle" font-family="Verdana, sans-serif" font-size="44" font-weight="700" fill="#F8FBFF">MODEL TOY</text>
+</svg>

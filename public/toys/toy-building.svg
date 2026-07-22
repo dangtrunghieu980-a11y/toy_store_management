@@ -1,0 +1,19 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="36" fill="#FFF0D6"/>
+  <rect x="48" y="48" width="864" height="624" rx="30" fill="#FFF8EC"/>
+  <rect x="146" y="442" width="668" height="140" rx="34" fill="#2E4057"/>
+  <rect x="184" y="332" width="176" height="112" rx="20" fill="#F46036"/>
+  <rect x="216" y="298" width="30" height="34" rx="10" fill="#FFD166"/>
+  <rect x="274" y="298" width="30" height="34" rx="10" fill="#FFD166"/>
+  <rect x="394" y="242" width="182" height="200" rx="22" fill="#3A86FF"/>
+  <rect x="426" y="208" width="30" height="34" rx="10" fill="#D9ED92"/>
+  <rect x="484" y="208" width="30" height="34" rx="10" fill="#D9ED92"/>
+  <rect x="542" y="208" width="30" height="34" rx="10" fill="#D9ED92"/>
+  <rect x="610" y="368" width="164" height="74" rx="18" fill="#FFBE0B"/>
+  <rect x="638" y="334" width="30" height="34" rx="10" fill="#FFE999"/>
+  <rect x="696" y="334" width="30" height="34" rx="10" fill="#FFE999"/>
+  <rect x="240" y="512" width="120" height="44" rx="18" fill="#FFD166"/>
+  <rect x="420" y="512" width="120" height="44" rx="18" fill="#D9ED92"/>
+  <rect x="600" y="512" width="120" height="44" rx="18" fill="#FFE999"/>
+  <text x="480" y="132" text-anchor="middle" font-family="Verdana, sans-serif" font-size="48" font-weight="700" fill="#2E4057">BUILD &amp; STACK</text>
+</svg>

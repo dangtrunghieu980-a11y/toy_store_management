@@ -1,0 +1,24 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="720" rx="36" fill="#FEE2E2"/>
+  <rect x="54" y="54" width="852" height="612" rx="34" fill="#FFF7F7"/>
+  <circle cx="770" cy="146" r="96" fill="#2563EB" opacity=".12"/>
+  <circle cx="174" cy="142" r="74" fill="#DC2626" opacity=".14"/>
+  <ellipse cx="478" cy="584" rx="310" ry="44" fill="#0F172A" opacity=".12"/>
+  <path d="M210 348h456c60 0 108 48 108 108v81H162v-141c0-27 21-48 48-48Z" fill="#DC2626"/>
+  <path d="M222 296h250c42 0 76 34 76 76v165H162V356c0-33 27-60 60-60Z" fill="#EF4444"/>
+  <rect x="218" y="340" width="118" height="90" rx="18" fill="#FEE2E2"/>
+  <rect x="374" y="340" width="118" height="90" rx="18" fill="#FEE2E2"/>
+  <path d="M565 392h132c22 0 40 18 40 40v105H565V392Z" fill="#B91C1C"/>
+  <path d="M610 430h82c11 0 20 9 20 20v36H610v-56Z" fill="#DBEAFE"/>
+  <circle cx="286" cy="548" r="62" fill="#111827"/>
+  <circle cx="286" cy="548" r="31" fill="#E5E7EB"/>
+  <circle cx="655" cy="548" r="62" fill="#111827"/>
+  <circle cx="655" cy="548" r="31" fill="#E5E7EB"/>
+  <rect x="504" y="250" width="52" height="84" rx="18" fill="#F59E0B"/>
+  <rect x="525" y="182" width="18" height="172" rx="9" fill="#F59E0B"/>
+  <circle cx="534" cy="168" r="34" fill="#FBBF24"/>
+  <path d="M202 252c46-80 151-116 246-78 33 13 59 33 80 58l-71 58c-36-41-99-53-149-29-29 13-53 36-68 64l-38-73Z" fill="#DC2626"/>
+  <path d="M229 256c45-54 123-76 195-47 20 8 38 19 54 33l-36 30c-38-28-91-34-134-13-18 8-34 21-47 36l-32-39Z" fill="#FBBF24"/>
+  <rect x="120" y="104" width="236" height="76" rx="38" fill="white" opacity=".92"/>
+  <text x="154" y="153" font-family="Verdana, sans-serif" font-size="30" font-weight="700" fill="#B91C1C">FIRE KIT</text>
+</svg>
